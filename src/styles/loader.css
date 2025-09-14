@@ -1,0 +1,104 @@
+/* Global Loader - Professional styles */
+.gl-loader-overlay {
+  /* Inline by default so it doesn't cover the whole app */
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+
+/* If not fullscreen, allow container usage without covering the whole page */
+.gl-loader-overlay.fullscreen {
+  position: fixed;
+  /* Explicit edges to avoid any browser quirks */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100vw;
+  height: 100vh;
+  /* Solid brand gradient so the page underneath does not show */
+  background: linear-gradient(135deg, #0f172a 0%, #111827 50%, #0b1223 100%);
+  z-index: 9999;
+}
+
+/* Optional: dim/transparent overlays if needed via extra classes */
+.gl-loader-overlay.dim {
+  background: rgba(17, 24, 39, 0.35);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+}
+
+.gl-loader-overlay.no-bg {
+  background: transparent;
+}
+
+.gl-loader-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+  padding: 24px 26px 22px 26px;
+  min-width: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gl-loader-text {
+  margin-top: 12px;
+  font-size: 15px;
+  color: #4b5563; /* gray-600 */
+  font-weight: 600;
+}
+
+/* Dots variant */
+.gl-loader-anim.dots {
+  display: inline-flex;
+  gap: 8px;
+}
+
+.gl-loader-anim.dots span {
+  width: 10px;
+  height: 10px;
+  background: #4F46E5; /* indigo-600 */
+  border-radius: 50%;
+  display: inline-block;
+  animation: gl-bounce 0.9s infinite ease-in-out both;
+}
+
+.gl-loader-anim.dots span:nth-child(1) { animation-delay: -0.18s; }
+.gl-loader-anim.dots span:nth-child(2) { animation-delay: -0.09s; }
+.gl-loader-anim.dots span:nth-child(3) { animation-delay: 0s; }
+
+@keyframes gl-bounce {
+  0%, 80%, 100% { transform: scale(0); opacity: 0.6; }
+  40% { transform: scale(1); opacity: 1; }
+}
+
+/* Bar variant */
+.gl-loader-anim.bar {
+  width: 180px;
+  height: 6px;
+  background: #eef2ff;
+  border-radius: 999px;
+  overflow: hidden;
+  position: relative;
+}
+
+.gl-loader-bar {
+  position: absolute;
+  left: -40%;
+  top: 0;
+  height: 100%;
+  width: 40%;
+  background: linear-gradient(90deg, #818cf8, #4f46e5);
+  border-radius: 999px;
+  animation: gl-slide 1.4s ease-in-out infinite;
+}
+
+@keyframes gl-slide {
+  0% { left: -40%; width: 40%; }
+  50% { left: 20%; width: 60%; }
+  100% { left: 100%; width: 40%; }
+}

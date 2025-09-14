@@ -1,0 +1,68 @@
+.loading-outer-bg {
+  min-height: 100vh;
+  min-width: 100vw;
+  background: linear-gradient(135deg, #cfd9df 0%, #e2ebf0 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading-card {
+  background: #fff;
+  padding: 2.5rem 2rem 2rem 2rem;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 320px;
+}
+
+.loading-brand {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #4F46E5;
+  letter-spacing: 1px;
+  margin-bottom: 1.2rem;
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loading-message {
+  margin-top: 1.2rem;
+  font-size: 1.1rem;
+  color: #666;
+  letter-spacing: 0.2px;
+}
+
+.loading-container.small {
+  width: 24px;
+  height: 24px;
+}
+
+.loading-container.medium {
+  width: 32px;
+  height: 32px;
+}
+
+.loading-container.large {
+  width: 48px;
+  height: 48px;
+}
+
+.loading-spinner {
+  width: 100%;
+  height: 100%;
+  border: 3px solid;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

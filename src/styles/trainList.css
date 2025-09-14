@@ -1,0 +1,189 @@
+.train-list-container {
+  padding: 24px;
+}
+
+.train-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.train-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  padding: 20px 28px;
+  min-width: 280px;
+  max-width: 340px;
+  flex: 1 1 280px;
+  display: flex;
+  align-items: center;
+  transition: box-shadow 0.2s;
+  cursor: pointer;
+}
+.train-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.13);
+  background: #f4f8ff;
+}
+.train-logo {
+  width: 48px;
+  height: 48px;
+  margin-right: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e3eafc;
+  border-radius: 50%;
+}
+.train-details {
+  flex: 1;
+}
+.train-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.train-meta {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 2px;
+}
+.train-meta span {
+  margin-right: 12px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 32px 0 0 0;
+  gap: 18px;
+}
+.pagination button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+.pagination button:disabled {
+  background: #bcd0f7;
+  color: #fff;
+  cursor: not-allowed;
+}
+.pagination span {
+  font-size: 1.05rem;
+  color: #222;
+  font-weight: 500;
+}
+
+.add-train-btn {
+  background: #22c55e;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  font-size: 1.05rem;
+  padding: 8px 22px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+.add-train-btn:hover {
+  background: #16a34a;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(30,41,59,0.35);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.modal-content {
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px 16px 14px 16px;
+  min-width: 240px;
+  max-width: 320px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.11);
+  animation: popin 0.18s cubic-bezier(.51,1.44,.93,.98);
+}
+.modal-content h3 {
+  font-size: 1.12rem;
+  margin-bottom: 12px;
+}
+.add-train-form label {
+  font-size: 0.97rem;
+  margin-bottom: 8px;
+}
+.add-train-form input[type="text"],
+.add-train-form input[type="number"] {
+  padding: 5px 8px;
+  font-size: 0.97rem;
+  margin-bottom: 6px;
+}
+.add-train-form button[type="submit"],
+.add-train-form button[type="button"] {
+  padding: 6px 14px;
+  font-size: 0.97rem;
+  border-radius: 5px;
+}
+@keyframes popin {
+  from { transform: scale(0.93); opacity: 0.3; }
+  to { transform: scale(1); opacity: 1; }
+}
+.add-train-form label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+.add-train-form input[type="text"],
+.add-train-form input[type="number"] {
+  width: 100%;
+  padding: 7px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  margin-top: 4px;
+  margin-bottom: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.17s;
+}
+.add-train-form input:focus {
+  border: 1.5px solid #2563eb;
+}
+.add-train-form button[type="submit"] {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 22px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+.add-train-form button[type="submit"]:hover {
+  background: #1d4ed8;
+}
+.add-train-form button[type="button"] {
+  background: #64748b;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+.add-train-form button[type="button"]:hover {
+  background: #334155;
+}

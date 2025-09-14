@@ -1,0 +1,56 @@
+#root {
+  max-width: 100%;
+  margin: 0 auto;
+  padding-top: 80px; /* Account for fixed navbar */
+  min-height: 100vh;
+}
+
+.light-mode {
+  color: #212529;
+}
+
+.light-mode a {
+  color: #4f46e5;
+  text-decoration: none;
+}
+
+.light-mode a:hover,
+.light-mode a:focus {
+  color: #6366f1;
+  text-decoration: underline;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 100%;
+  padding: 0 1rem;
+  margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1280px;
+  }
+}
