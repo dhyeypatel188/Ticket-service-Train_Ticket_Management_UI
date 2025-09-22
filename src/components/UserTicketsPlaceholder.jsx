@@ -18,7 +18,7 @@ function generateCoachSeats() {
   return seats;
 }
 
-import { v4 as uuidv4 } from 'uuid';
+import { v4 as uuidv4 } from "uuid";
 import API_URLS from '../utils/apiUrls';
 import Loader from './Loader';
 
